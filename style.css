@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Astloch:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+*{
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+
+    background: url(../img/62a17e0e6b25b00d843a402d544b8a83c42ffc98.jpg);
+            background-size:100% ;
+
+}
+.box{
+    width: 60%;
+    margin: 0 auto;
+    background: #C8BEB9;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+nav{
+    background: #344D2F;
+    border-radius: 15px;
+            width: 80%;
+    height: 50px;
+    margin-top: 2.5%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav_item{
+    width: 20%;
+    border-radius: 5px;
+    background: #A81817;
+    height: 35px;
+        color: white;
+  font-family: "Astloch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  line-height: 35px;
+  font-size: 28px;
+}
+header{
+        width: 80%;
+    height: 100px;
+    background: #A81817;
+    color: white;
+  font-family: "Astloch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 42px;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 15px;
+  margin-top: 2.5%;
+}
+
+main{
+    width: 80%;
+    
+}
+.one{
+    width: 100%;
+    height: 500px;
+    background: white;
+    border-radius: 15px;
+    margin-top: 2.5%;
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-evenly;
+}
+.img{
+    width: 40%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqlcedy8eo-M-7b3ZBrbB3fzWl22o5Erk4IbzGzKcqYw&s=10);
+    height: 475px;
+    margin-top: 1.5%;
+}
+.text1{
+    display: block;
+    margin-top: 1.5%;
+    width: 56%;
+  font-family: "Pirata One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 19px;
+}
+.imgg{
+    width: 40%;
+    background: url(https://lumiere-a.akamaihd.net/v1/images/p_frozen_18373_3131259c.jpeg);
+    background-size:100% 100% ;
+    height: 475px;
+    margin-top: 1.5%;
+}
+.text2{
+    display: block;
+        margin-top: 1.5%;
+    width: 56%;
+  font-family: "Pirata One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 19px;
+}
+.two{
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    margin-top: 2.5%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.s1{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.s{
+    text-align: center;
+      font-family: "Astloch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+margin-left: 37.5%;
+  font-size: 42px;
+}
+.s2{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 25px;
+}
+.s2_item1{
+    width: 30%;
+    background: url(https://lumiere-a.akamaihd.net/v1/images/p_frozen_18373_3131259c.jpeg);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.s2_item2{
+    width: 30%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqlcedy8eo-M-7b3ZBrbB3fzWl22o5Erk4IbzGzKcqYw&s=10);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.s2_item3{
+    width: 30%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRugAwm3rp01oxmLz2zcUi67GB3aPrVNhKAgnxMxlcGBg&s);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.s2_item4{
+    width: 30%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Xjoe_638gyAjKO1MjMwgIxaS89Xdkdb5MItULYfaBW3s3Uvy-Lg7yiE&s=10);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.s2_item5{
+    width: 30%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAu9hd5dXnbACGDOLql2DcFlnD1IFwo3PfleeZF0xMFKRZp1O0MdAJnHY&s=10);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.s2_item6{
+    width: 30%;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXA_0U7T-emwt2LQoegtEoMYjv3PzIaxQOFy-2e1ZTgPMxkiwJf1q4-Go&s=10);
+    background-size: 100% 100%;
+    height: 300px;
+}
+.sr{
+    color: #fff176;
+    text-shadow: 0 0 10px yellow, 0 0 25px orange;
+    animation: glow 1.5s infinite alternate;
+}
+
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px yellow, 0 0 10px orange;
+    }
+
+    to {
+        text-shadow: 0 0 15px yellow, 0 0 35px orange, 0 0 50px gold;
+    }
+}
+@media screen and (width<480px){
+    .sr{
+        font-size: 30px;
+    }
+    nav{
+        height: 150px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .nav_item{
+        height: 60px;
+        width: 45%;
+        font-size: 19px;
+        line-height: 60px;
+    }
+    .img{
+        width: 75%;
+        height: 200px;
+        background-size: 100% 100%;
+    }
+    .text1{width: 100%;
+    font-size: 15px;
+    }
+    .imgg{
+                width: 75%;
+        height: 200px;
+        background-size: 100% 100%;
+        order: 1;
+    }
+        .text2{width: 100%;
+    font-size: 15px;
+    order: 2;
+    }
+    .s{
+        margin-left: 0;
+    }
+    .s2_item1{
+        width: 35%;
+        height: 100px;
+    }
+        .s2_item2{
+        width: 35%;
+        height: 100px;
+    }
+        .s2_item3{
+        width: 35%;
+        height: 100px;
+    }
+        .s2_item4{
+        width: 35%;
+        height: 100px;
+    }
+        .s2_item5{
+        width: 35%;
+        height: 100px;
+    }
+        .s2_item6{
+        width: 35%;
+        height: 100px;
+    }
+    body{
+        background-size: 100% 100%;
+    }
+}
